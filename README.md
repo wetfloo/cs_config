@@ -68,4 +68,4 @@ I really like having consistency across games in this regard
 | Serious Sam Classics (TFE/TSE) | `0.072`     | `800` | Player sensitivity set to 50%, mouse acceleration **ON**, smoothing **OFF**. Set using `inp_fMouseSensitivity` cvar |
 | Devil Daggers                  | `0.058`     | `800` | Exact parameter value can be set by holding `Ctrl` and clicking on an option                                        |
 | DUSK                           | `0.0565`    | `800` | Click on a value to set the exact one                                                                               |
-| PAYDAY: The Heist              | `0.015`     | `800` | Config not available inside this repo. Only possible to set to this value with custom DAHM sensitivity bounds       |
+| PAYDAY: The Heist              | `0.013`     | `800` | Config not available inside this repo. Only possible to set to this value with custom DAHM sensitivity bounds       |
